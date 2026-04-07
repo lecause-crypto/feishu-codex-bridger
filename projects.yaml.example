@@ -1,0 +1,50 @@
+# Copy this file to projects.yaml and replace the sample workdir paths
+# with real local paths on your machine.
+
+# Default project selected at startup and after /reset
+defaultProject: work
+# Default model profile selected at startup and after /reset
+defaultModelProfile: fast
+# Default execution mode: safe | unsafe
+defaultExecutionMode: unsafe
+# Default thread behavior when there is no warm runtime:
+# - new: start a fresh thread
+# - resume-last: resume the latest thread for the current workdir
+defaultThreadStartMode: resume-last
+# Emoji shown on the user message while Codex is actively processing
+typingEmojiType: Typing
+# Emoji shown on queued Codex requests waiting behind another task
+waitingEmojiType: Pin
+
+# Project list used by /use
+projects:
+  work:
+    # Windows sample:
+    # workdir: C:/Users/yourname/Documents/work/project-a
+    # macOS sample:
+    workdir: /Users/yourname/Documents/work/project-a
+    description: main workspace
+
+  sandbox:
+    # Windows sample:
+    # workdir: C:/Users/yourname/Documents/work/project-b
+    # macOS sample:
+    workdir: /Users/yourname/Documents/work/project-b
+    description: secondary workspace
+
+# Named model profiles used by /model
+modelProfiles:
+  default:
+    model: gpt-5.4
+    reasoningEffort: medium
+    description: gpt-5.4 + medium
+
+  fast:
+    model: gpt-5.4-mini
+    reasoningEffort: low
+    description: gpt-5.4-mini + low
+
+  deep:
+    model: gpt-5.4
+    reasoningEffort: high
+    description: gpt-5.4 + high

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.env
+.DS_Store
+
+.codex-sessions
+.codex-app-ts-doc/
+.codex-*/
+.tmp-codex-home*
+codexhome_test/
+.runtime/
+
+app-server-*.log
+*.log
+
+projects.yaml
