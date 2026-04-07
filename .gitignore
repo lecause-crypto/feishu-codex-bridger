@@ -13,4 +13,6 @@ codexhome_test/
 app-server-*.log
 *.log
 
-projects.yaml
+projects.yamlgit init
+git add .
+git status
